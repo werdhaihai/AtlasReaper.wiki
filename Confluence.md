@@ -1,6 +1,10 @@
 # Confluence Subcommands
 
+The confluence command contains several subcommands.
+
 ```
+PS C:\> .\AtlasReaper.exe confluence --help
+
                                                    .@@@@
                                                @@@@@
                                             @@@@@   @@@@@@@
