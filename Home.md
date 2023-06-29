@@ -21,7 +21,7 @@ Welcome to the AtlasReaper wiki!
 
 ## Table of contents
 
-[Overview]()
-[Building]()
-[Confluence]()
-[Jira]()
+* [Overview]()
+* [Building]()
+* [Confluence]()
+* [Jira]()
