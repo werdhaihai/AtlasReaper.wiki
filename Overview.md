@@ -25,3 +25,7 @@ Blog post: [Sowing Chaos and Reaping Rewards in Confluence and Jira](https://med
 
 
 ## Table of contents
+
+Building
+Confluence
+Jira
