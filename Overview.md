@@ -1,5 +1,5 @@
 
-# AtlasReaper
+# Overview
 
 AtlasReaper is a command-line tool developed for offensive security purposes, primarily focused on reconnaissance of Confluence and Jira. It also provides various features that can be helpful for tasks such as credential farming and social engineering. The tool is written in C#.
 
@@ -22,10 +22,3 @@ Blog post: [Sowing Chaos and Reaping Rewards in Confluence and Jira](https://med
                                                @@@@@@@@@@@@@@@@. @@
                                                   @werdhaihai
 ```
-
-
-## Table of contents
-
-Building
-Confluence
-Jira
