@@ -23,5 +23,8 @@ Welcome to the AtlasReaper wiki!
 
 * [Overview](./Overview)
 * [Building]()
-* [Confluence]()
-* [Jira]()
+* [Confluence](./Confluence)
+    * [attach](./Confluence#Attach)
+
+
+* [Jira](./Jira)
