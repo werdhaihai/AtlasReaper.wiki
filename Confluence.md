@@ -36,8 +36,6 @@ AtlasReaper 1.0.0.0
 
   listspaces         List spaces
 
-  revert             Revert page to previous state
-
   search             Search Confluence
 
   help               Display more information on a specific command.
