@@ -19,4 +19,7 @@ Install-Package CommandLineParser
 
 4. After the packages are installed, build the project as Release. Go to `Build -> Build Solution`.
 
-
+Jump To:
+- [Confluence](./Confluence)
+- [Jira](./Jira)
+- [Home](./Home)
