@@ -22,7 +22,7 @@ Welcome to the AtlasReaper wiki!
 ## Table of contents
 
 * [Overview](./Overview)
-* [Building]()
+* [Install](./Install)
 * [Confluence](./Confluence)
   * [attach](./Confluence#attach)
   * [download](./Confluence#download)
