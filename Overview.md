@@ -10,7 +10,7 @@ AtlasReaper extends its functionality with write operations, enabling users to a
 Blog post: [Sowing Chaos and Reaping Rewards in Confluence and Jira](https://medium.com/specter-ops-posts/sowing-chaos-and-reaping-rewards-in-confluence-and-jira-7a90ba33bf62)
 
 Jump to:
-- [Building](./Building)
+- [Install](./Install)
 - [Confluence](./Confluence)
 - [Jira](./Jira)
 - [Home](./Home)
