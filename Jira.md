@@ -78,7 +78,12 @@ PS C:\> .\AtlasReaper.exe jira addcomment
 This example uses all of the flags. This will @/mention (`--at`) the user associated with the provided user id. It leaves a message (`-m`) and adds a deceptive link. The deceptive link will appear to be for https://stricklandpropane.com/login, but will actually go to https://example.com/login
 
 ```
-PS C:\> .\AtlasReaper.exe jira addcomment -u $URL -c $COOKIE -i DEV-1 -m "Can you verify your password here?" -l "https://example.com/login" -t "https://stricklandpropane.com/login" --at e97bdc83f25a6e109e8c7a4d
+PS C:\> .\AtlasReaper.exe jira addcomment `
+    -u $URL -c $COOKIE -i DEV-1 `
+    -m "Can you verify your password here?" `
+    -l "https://example.com/login" `
+    -t "https://stricklandpropane.com/login" `
+    --at e97bdc83f25a6e109e8c7a4d
 ```
 
 ## Attach
