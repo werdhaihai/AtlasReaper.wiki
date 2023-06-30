@@ -47,14 +47,42 @@ AtlasReaper 1.0.0.0
 
 ## Attach
 
+**Help**
+
+**Example**
+
 ## Embed
+
+**Help**
+
+**Example**
 
 ## Link
 
+**Help**
+
+**Example**
+
 ## ListAttachments
+
+**Help**
+
+**Example**
 
 ## ListPages
 
+**Help**
+
+**Example**
+
 ## ListSpaces
 
+**Help**
+
+**Example**
+
 ## Search
+
+**Help**
+
+**Example**
