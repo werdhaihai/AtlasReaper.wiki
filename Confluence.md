@@ -191,6 +191,10 @@ AtlasReaper 1.0.0.0
 
 ## ListPages
 
+To return pages from a given space or all spaces, use the `listpages` subcommand. The `-b/--body` switch will return a "readable" format of the page's contents. The `-a/--all` option can be used to dump all pages.
+
+> **NOTE**: The all option will potentially need to make a lot of web requests as it tries to retrieve all of the pages. This can result in a large amount of data being returned, especially if used without `-s/--space` or with `-b/--body`
+
 **Help**
 
 ```
@@ -223,10 +227,51 @@ AtlasReaper 1.0.0.0
 
 **Example**
 
+Returning all pages for a specific space.
+
 ```
+PS C:\> .\AtlasReaper.exe confluence listpages -u $URL -c $COOKIE -s 2403816 --all
+
+Authenticated as: Hank Hill
+Page Title: IT
+Updated   : 2023-06-21T00:01:38.450Z
+Page Id   : 2403821
+
+Page Title: Get the most out of your team space
+Updated   : 2023-06-21T00:01:38.365Z
+Page Id   : 2403823
+
+Page Title: IT change management
+Updated   : 2023-06-21T00:01:38.266Z
+Page Id   : 2403824
+
+Page Title: IT project poster
+Updated   : 2023-06-21T00:01:38.175Z
+Page Id   : 2403826
+```
+
+Returning a specific page and it's body.
+
+```
+PS C:\> .\AtlasReaper.exe confluence listpages -u $URL -c $COOKIE -p 3408072 --body
+
+Authenticated as: Craig Wright
+Page Title: IT
+Updated   : 2023-06-21T00:01:38.450Z
+Page Id   : 3408072
+Page Body :
+                Welcome to your IT team space!
+                You're in the space
+                overview
+                . It's what visitors first see, like a landing page for your space
+                Click ?? Edit to customize your overview
+                A space contains
+                pages
 ```
 
 ## ListSpaces
+
+The `listspaces` subcommand will list the spaces in Confluene. It has a few options including one to filter the type of space returned. By default a personal space is created for all new users.
 
 **Help**
 
@@ -257,6 +302,38 @@ AtlasReaper 1.0.0.0
 **Example**
 
 ```
+PS C:\> .\AtlasReaper.exe confluence listspaces -u $URL -c $COOKIE
+
+Authenticated as: Hank Hill
+    Space Name  : IT
+    Space Id    : 2403816
+    Space Key   : IT
+    Space Type  : global
+    Space Status: current
+
+    Space Name  : FINANCE
+    Space Id    : 2664114
+    Space Key   : FINANCE
+    Space Type  : global
+    Space Status: current
+
+    Space Name  : HR
+    Space Id    : 3604801
+    Space Key   : HR
+    Space Type  : global
+    Space Status: current
+
+    Space Name  : DEV
+    Space Id    : 8091384
+    Space Key   : DEV
+    Space Type  : global
+    Space Status: current
+
+    Space Name  : Hank Hill
+    Space Id    : 98306
+    Space Key   : ~897452e18ead890e8a
+    Space Type  : personal
+    Space Status: current
 ```
 
 ## Search
