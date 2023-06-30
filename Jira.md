@@ -2,7 +2,7 @@
 
 The jira command contains several subcommands.
 
-### Help
+**Help**
 
 ```
 .\AtlasReaper.exe jira --help
@@ -51,7 +51,7 @@ AtlasReaper 1.0.0.0
 
 The `addcomment` subcommand can be used to add a comment to an existing Issue.
 
-### Help
+**Help**
 
 ```
 PS C:\> .\AtlasReaper.exe jira addcomment
@@ -73,7 +73,7 @@ PS C:\> .\AtlasReaper.exe jira addcomment
   -o, --output     Save output to file
 ```
 
-### Example
+**Example**
 
 This example uses all of the flags. This will @/mention (`--at`) the user associated with the provided user id. It leaves a message (`-m`) and adds a deceptive link. The deceptive link will appear to be for https://stricklandpropane.com/login, but will actually go to https://example.com/login
 
@@ -83,33 +83,33 @@ PS C:\> .\AtlasReaper.exe jira addcomment -u $URL -c $COOKIE -i DEV-1 -m "Can yo
 
 ## Attach
 
-### Help
+**Help**
 
-### Example
+**Example**
 
 ## CreateIssue
 
-### Help
+**Help**
 
-### Example
+**Example**
 
 ## Download
 
-### Help
+**Help**
 
-### Example
+**Example**
 
 ## ListAttachments
 
-### Help
+**Help**
 
-### Example
+**Example**
 
 ## ListIssues
 
 The `listissues` command can list issues from a single project or all projects. To include any attachments or comments on the issue use the `--attachments` or `--comments` switches.
 
-### Help
+**Example**
 
 ```
 PS C:\> .\AtlasReaper.exe jira listissues --help
@@ -139,7 +139,7 @@ AtlasReaper 1.0.0.0
   --version        Display version information.
 ```
 
-### Example
+**Example**
 
 This example lists issues from the DEV project and includes the comments and attachments for the issue. 
 
@@ -175,7 +175,7 @@ Authenticated as: Hank Hill
 
 ## ListProjects
 
-### Help
+**Help**
 
 ```
 PS C:\> .\AtlasReaper.exe jira listprojects --help
@@ -200,7 +200,7 @@ AtlasReaper 1.0.0.0
   --version       Display version information.
 ```
 
-### Example
+**Example**
 
 ```
 PS C:\> .\AtlasReaper.exe jira listprojects -u $URL -c $COOKIE
@@ -231,7 +231,7 @@ Total projects = 1
 
 The `listusers` subcommand lists out all users of the Atlassian tenant. The `--full` switch outputs additional information about each user, including the User Id and status of the user. The User Id can be used in other operations to mention one or more users.
 
-### Help
+**Help**
 
 ```
 PS C:\> .\AtlasReaper.exe jira listusers --help
@@ -252,7 +252,7 @@ AtlasReaper 1.0.0.0
 
 ```
 
-### Example
+**Example**
 
 ```
 PS C:\> .\AtlasReaper.exe jira listusers -u $URL -c $COOKIE --full
@@ -271,6 +271,6 @@ User Email: hank.hill@stricklandpropane.com
 
 ## Search
 
-### Help
+**Help**
 
-### Example
+**Example**
