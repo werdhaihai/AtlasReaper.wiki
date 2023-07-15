@@ -54,7 +54,7 @@ The `addcomment` subcommand can be used to add a comment to an existing Issue.
 **Help**
 
 ```
-PS C:\> .\AtlasReaper.exe jira addcomment
+PS C:\> .\AtlasReaper.exe jira addcomment --help
 
   --at             User id to @ on the comment (get user id from the jira listusers command)
 
@@ -90,11 +90,65 @@ PS C:\> .\AtlasReaper.exe jira addcomment `
 
 **Help**
 
+```
+PS C:\> .\AtlasReaper.exe jira attach --help
+
+  -a, --attachment    Attachment Id to attach to page (if attachment is already created)
+
+  --comment           (Default: untitled) Comment for uploaded file
+
+  -f, --file          File to attach
+
+  -i, --issue         Issue to add attachment
+
+  -n, --name          Name of file attachment. (Defaults to filename passed with -f/--file
+
+  -t, --text          Text to add to page to provide context (e.g "I uploaded this file, please take a look")
+
+  -u, --url           Required. Jira URL
+
+  -c, --cookie        cloud.session.token
+
+  -o, --output        Save output to file
+
+  --help              Display this help screen.
+
+  --version           Display version information.
+```
+
 **Example**
 
 ## CreateIssue
 
 **Help**
+
+```
+PS C:\> .\AtlasReaper.exe jira createissue --help
+
+  --at                User id to @ on the comment (get user id from the jira listusers command)
+
+  -i, --issue-type    Required. Issue type to create
+
+  -l, --link          Url to link to
+
+  -m, --message       Message to add to the issue (i.e. I need you to take a look at this)
+
+  -p, --project       Required. Project to create issue for
+
+  -s, --summary       (Default: Looking for Solutions) Issue summary (title)
+
+  -t, --text          (Default: Here) Link text to display
+
+  -u, --url           Required. Jira URL
+
+  -c, --cookie        cloud.session.token
+
+  -o, --output        Save output to file
+
+  --help              Display this help screen.
+
+  --version           Display version information.
+```
 
 **Example**
 
@@ -102,11 +156,55 @@ PS C:\> .\AtlasReaper.exe jira addcomment `
 
 **Help**
 
+```
+PS C:\> .\AtlasReaper.exe jira download --help
+
+  -a, --attachments    Required. Comma-separated attachment ids to download (no spaces)
+
+  -o, --output-dir     Directory to save downloads to
+
+  -u, --url            Required. Jira URL
+
+  -c, --cookie         cloud.session.token
+
+  -o, --output         Save output to file
+
+  --help               Display this help screen.
+
+  --version            Display version information.
+```
+
 **Example**
 
 ## ListAttachments
 
 **Help**
+
+```
+PS C:\> .\AtlasReaper.exe jira listattachments --help
+
+  -a, --all         (Default: false) Return all attachments for supplied project id
+
+  --all-projects    (Default: false) Return attachments for all projects. WARNING!! This can make a lot of requests!
+
+  -i, --include     Comma-separated list of extensions to include (e.g. png,jpeg)
+
+  -l, --limit       (Default: 100) Number or attachments to return
+
+  -p, --project     Project to return attachments for
+
+  -x, --exclude     Comma-separated list of extensions to exclude (e.g. png,jpeg)
+
+  -u, --url         Required. Confluence URL
+
+  -c, --cookie      cloud.session.token
+
+  -o, --output      Save output to file
+
+  --help            Display this help screen.
+
+  --version         Display version information.
+```
 
 **Example**
 
@@ -277,5 +375,29 @@ User Email: hank.hill@stricklandpropane.com
 ## Search
 
 **Help**
+
+```
+PS C:\> .\AtlasReaper.exe jira search --help
+
+  -a, --all        (Default: false) Return all matches
+
+  --attachments    (Default: false) Include attachments
+
+  --comments       (Default: false) Include Comments
+
+  -l, --limit      (Default: 100) Number of results to return
+
+  -q, --query      Required. String or phrase to query
+
+  -u, --url        Required. Jira URL
+
+  -c, --cookie     cloud.session.token
+
+  -o, --output     Save output to file
+
+  --help           Display this help screen.
+
+  --version        Display version information.
+```
 
 **Example**
